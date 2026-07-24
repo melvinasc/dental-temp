@@ -33,7 +33,7 @@
   --shadow-soft: 0 4px 20px rgba(18, 53, 91, 0.08);
   --shadow-hover: 0 12px 30px rgba(18, 53, 91, 0.15);
 
-  --max-width: 1180px;
+  --max-width: 1320px;
   --transition: all 0.3s ease;
 }
 
@@ -123,7 +123,7 @@ textarea:focus-visible {
 }
 
 .section-heading {
-  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-size: clamp(3rem, 5vw, 4.5rem);
   font-weight: 600;
   margin-bottom: 16px;
 }
@@ -154,12 +154,15 @@ textarea:focus-visible {
 
 .about-grid {
     display: grid;
-    grid-template-columns: 65% 35%;
+    grid-template-columns: 60% 40%;
     gap: 70px;
     align-items: start;
 }
 
 .about-text {
+    font-size: 1.32rem;
+    line-height: 1.8;
+    color: #4B5563;
     max-width: 100%;
 }
 
@@ -774,7 +777,8 @@ textarea:focus-visible {
     order: -1;
   }
 
-  .grid-2 {
+  .grid-2,
+  .about-grid {
     grid-template-columns: 1fr;
   }
 
