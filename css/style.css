@@ -155,16 +155,45 @@ textarea:focus-visible {
 .about-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 120px;
+    gap: 80px;
     align-items: start;
 }
 
+/* Make the heading span across both columns */
+.about-grid > div:first-child {
+    display: contents;
+}
+
+/* Eyebrow */
+.about-grid > div:first-child .eyebrow {
+    grid-column: 1 / -1;
+    margin-bottom: 12px;
+}
+
+/* Heading */
+.about-grid > div:first-child .section-heading {
+    grid-column: 1 / -1;
+    max-width: 900px;
+    margin-bottom: 40px;
+}
+
+/* First paragraph */
+.about-grid > div:first-child .about-text {
+    grid-column: 1;
+}
+
+/* Second paragraph */
+.about-grid > div:last-child {
+    grid-column: 2;
+    padding-top: 0;
+}
+
+
 .about-text {
-    font-size: 1.2rem;
-    line-height: 1.8;
+    font-size: 1.18rem;
+    line-height: 1.9;
     color: #4B5563;
-    max-width: none;
-    width: 100%;
+    max-width: 100%;
 }
 
 .grid-4 {
@@ -779,9 +808,16 @@ textarea:focus-visible {
   }
 
   .grid-2,
-  .about-grid {
-    grid-template-columns: 1fr;
-  }
+ .about-grid {
+        grid-template-columns: 1fr;
+    }
+ .about-grid > div:first-child {
+        display: block;
+    }
+
+ .about-grid > div:last-child {
+        grid-column: auto;
+    }
 
   .grid-3,
   .steps {
